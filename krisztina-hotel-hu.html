@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krisztina Hotel | Családi vendégház Újlengyelben</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Glory:wght@300..800&display=swap">
+<style>
+:root{--forest:#0E3B26;--leaf:#3A7555;--gold:#F6C343;--mist:#E9F1E4;--sage:#B9D3C2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 1.3rem/1.5 Glory,system-ui,sans-serif;background:var(--mist);color:var(--forest)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+h1,h2,h3{line-height:.95;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(3rem,7vw,7rem);margin-bottom:1.5rem}
+h3{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1rem}
+
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.4rem 5%;background:var(--forest);color:var(--mist);transition:padding .25s}
+header.small{padding-block:.7rem;box-shadow:0 8px 24px #0005}
+.logo{font-size:2rem;font-weight:800}
+nav{display:flex;align-items:center;gap:1.8rem;font-weight:600}
+.btn{display:inline-block;background:var(--gold);color:var(--forest);padding:.7rem 1.8rem;border-radius:99px;font-weight:800}
+#menu{display:none;background:none;border:2px solid var(--gold);color:var(--gold);border-radius:99px;padding:.4rem 1.2rem;font:800 1.1rem Glory,sans-serif}
+
+.hero{background:var(--forest);color:var(--mist);padding:3rem 5% 0}
+h1{font-size:clamp(4.5rem,17vw,16rem);line-height:.82;letter-spacing:-.03em;color:var(--gold)}
+.intro{font-size:clamp(1.5rem,2.6vw,2.2rem);line-height:1.3;max-width:34ch;padding:2.5rem 0 3.5rem}
+.gates{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:1.2rem;align-items:end}
+.gates button{height:clamp(220px,34vw,460px);border:0;background:var(--leaf);border-radius:999px 999px 0 0;overflow:hidden;cursor:zoom-in}
+.gates button:nth-child(2){height:clamp(280px,44vw,600px)}
+.gates img{width:100%;height:100%;object-fit:cover;color:var(--mist);transition:transform .4s}
+.gates button:hover img{transform:scale(1.05)}
+
+.centre{background:var(--gold);padding:6rem 5%;display:flex;flex-wrap:wrap;align-items:center;gap:3.5rem}
+.centre>*{flex:1 1 380px}
+.km{font-size:clamp(9rem,26vw,22rem);font-weight:800;line-height:.8}
+.km small{font-size:.35em}
+
+.outside{padding:7rem 5%}
+.cards{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem}
+article{border-radius:32px;padding:3rem;background:var(--sage)}
+article:first-child{background:var(--forest);color:var(--mist)}
+
+.letter{padding:0 5% 7rem;max-width:1200px}
+blockquote{font-size:clamp(2rem,4.5vw,4rem);font-weight:300;line-height:1.1;margin-bottom:2rem}
+
+footer{background:var(--forest);color:var(--mist);border-radius:64px 64px 0 0;text-align:center;padding:6rem 5% 3rem}
+footer h2{font-size:clamp(4rem,11vw,10rem)}
+footer .btn{font-size:2rem;padding:1.2rem 4rem}
+footer p{margin-top:4rem;font-size:1.1rem}
+
+dialog{margin:auto;border:0;background:none;max-width:92vw}
+dialog::backdrop{background:#04150dee}
+dialog img{display:block;width:min(900px,90vw);max-height:80vh;object-fit:contain}
+dialog button{display:block;margin:1rem auto 0;border:0;cursor:pointer;font:800 1.2rem Glory,sans-serif}
+
+@media(max-width:1100px){
+  #menu{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:1.5rem;background:var(--forest)}
+  nav.open{display:flex}
+  .cards{grid-template-columns:1fr}
+  .gates{gap:.5rem}
+  article{padding:2rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top">Krisztina Hotel</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav">
+    <a href="#location">Elhelyezkedés</a>
+    <a href="krisztina-hotel-services-hu.html">Szolgáltatások</a>
+    <a href="https://www.bernula.hu/Hotel_galeria.html">Galéria</a>
+    <a href="https://www.bernula.hu/Hotel_elerhetoseg.html">Kapcsolat</a>
+    <a href="krisztina-hotel.html" lang="en">English</a>
+    <a href="krisztina-hotel-de.html" lang="de">Deutsch</a>
+    <a class="btn" href="https://www.bernula.hu/Hotel_foglalasM.php">Szobafoglalás</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Aludjon az erdőben.</h1>
+    <p class="intro">Családi vendégház zöld kapuk mögött Újlengyelben, Pest megye déli részén. Kisbabákat és háziállatokat is szeretettel várunk.</p>
+    <div class="gates">
+      <button aria-label="Fotó nagyítása 1"><img src="https://www.bernula.hu/fotok_hotel02.jpg" alt="Vendégház fotó 1"></button>
+      <button aria-label="Fotó nagyítása 2"><img src="https://www.bernula.hu/fotok_hotel01.jpg" alt="Vendégház fotó 2"></button>
+      <button aria-label="Fotó nagyítása 3"><img src="https://www.bernula.hu/fotok_hotel03.jpg" alt="Vendégház fotó 3"></button>
+    </div>
+  </section>
+
+  <section class="centre" id="location">
+    <div class="km"><span id="km">6</span><small>km</small></div>
+    <div>
+      <h2>Magyarország közepétől</h2>
+      <p>Pusztavacs, az ország földrajzi középpontja itt van a szomszédban. A falu a 405-ös útról és az M5-ös autópályáról is könnyen megközelíthető.</p>
+    </div>
+  </section>
+
+  <section class="outside">
+    <h2>Lépjen ki, és lassítson le</h2>
+    <div class="cards">
+      <article><h3>Borókaerdők</h3><p>Sétáljon a pótharaszti természetvédelmi területen, és keresse fel egy középkori mezőváros templomának romjait.</p></article>
+      <article><h3>Tanyavilág</h3><p>A falu határában fekvő tanyák ma is őrzik az Alföld hagyományos kultúráját.</p></article>
+    </div>
+  </section>
+
+  <section class="letter">
+    <blockquote>Kedves Látogató! Falunk erdők ölelésében rejtőzik. Lakói tisztán és rendben tartják utcáit és tereit. Jöjjön el hozzánk pihenni.</blockquote>
+    <strong>Várjuk Önt! Bernula Attila</strong>
+  </section>
+</main>
+
+<footer>
+  <h2>Nyitva a kapu</h2>
+  <a class="btn" href="https://www.bernula.hu/Hotel_foglalasM.php">Szobafoglalás</a>
+  <p>Krisztina Hotel, Újlengyel, Magyarország</p>
+</footer>
+
+<dialog id="viewer" aria-label="Fotónézegető">
+  <img alt="">
+  <form method="dialog"><button class="btn">Bezárás</button></form>
+</dialog>
+
+<script>
+const header = document.querySelector('header');
+const nav = document.getElementById('nav');
+const menu = document.getElementById('menu');
+const viewer = document.getElementById('viewer');
+
+addEventListener('scroll', () => header.classList.toggle('small', scrollY > 40), { passive: true });
+
+function setMenu(open) {
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', open);
+  menu.textContent = open ? 'Bezárás' : 'Menü';
+}
+menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+document.querySelectorAll('.gates button').forEach(button => {
+  button.addEventListener('click', () => {
+    const photo = button.querySelector('img');
+    const big = viewer.querySelector('img');
+    big.src = photo.src;
+    big.alt = photo.alt;
+    viewer.showModal();
+  });
+});
+viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+</script>
+</body>
+</html>
